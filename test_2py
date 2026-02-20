@@ -1,0 +1,11 @@
+from ultralytics import YOLO
+
+
+
+model= YOLO(model="./yolo11n.pt",task = "detect")
+
+#不加task参数也行
+# model= YOLO(model="./yolo11n.pt")
+
+#将一个存放图像的文件夹作为待检测源
+result = model(source="./ultralytics/assets")
